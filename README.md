@@ -544,6 +544,7 @@ Production apps whose use of Capacitor is publicly documented.
 - [snapAddy](https://capawesome.io/blog/case-study-snapaddy-live-updates/) - B2B contact data capture app with more than 200,000 monthly active users.
 - [Spreekuur.nl](https://ionic.io/resources/case-studies/topicus) - Dutch healthcare consultation app by Topicus, built with Ionic 7 and Capacitor 5.
 - [StoryHunt](https://capawesome.io/blog/case-study-storyhunt/) - Travel app with interactive maps and audio tours, built with Ionic, Angular, and Capacitor.
+- [Violin Fingering: Sheet Music](https://a442.org/help) - MusicXML score reader for iPhone and iPad that shows violin string names and finger numbers.
 - [YesHelp](https://ionic.io/resources/case-studies/yeshelp) - Social assistance app built with Capacitor for iOS and Android.
 
 ### Showcase
