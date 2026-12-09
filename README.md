@@ -338,6 +338,7 @@ Maintained by the [Capawesome](https://capawesome.io/) team. See the [full SDK l
 - [@capawesome/capacitor-android-battery-optimization](https://capawesome.io/docs/sdks/capacitor/android-battery-optimization/) - Manage battery optimization and Doze exemptions.
 - [@capawesome/capacitor-android-edge-to-edge-support](https://capawesome.io/docs/sdks/capacitor/android-edge-to-edge-support/) - Enable edge-to-edge display and style the system bars.
 - [@capawesome/capacitor-android-intent-launcher](https://capawesome.io/docs/sdks/capacitor/android-intent-launcher/) - Launch arbitrary Android intents, start activities, and read their results.
+- [@capawesome/capacitor-android-restore-credentials](https://capawesome.io/docs/sdks/capacitor/android-restore-credentials/) - Zero-tap sign-in restoration on a new device via the Restore Credentials API.
 - [@capawesome/capacitor-android-sms-retriever](https://capawesome.io/docs/sdks/capacitor/android-sms-retriever/) - OTP autofill via the SMS User Consent and Phone Number Hint APIs.
 - [@capawesome/capacitor-light-sensor](https://capawesome.io/docs/sdks/capacitor/light-sensor/) - Read real-time ambient light illuminance in lux via event listeners.
 - [@capawesome/capacitor-managed-configurations](https://capawesome.io/docs/sdks/capacitor/managed-configurations/) - Read MDM-managed app configuration settings.
