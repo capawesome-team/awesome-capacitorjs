@@ -542,6 +542,7 @@ Production apps whose use of Capacitor is publicly documented.
 - [Kapsula](https://dev.to/vladifedorov/running-untrusted-single-file-html-as-a-phone-app-sandbox-exact-alarms-and-a-5-method-bridge-2lc6) - App that runs a single user-supplied HTML file as a sandboxed mini-app with exact alarms, with a write-up of its Capacitor sandbox and bridge architecture.
 - [Komed Health](https://ionic.io/resources/case-studies/komed) - Clinical communication app for hospitals, built with Capacitor and custom plugins.
 - [MyBlock](https://ionic.io/resources/case-studies/hrblock) - Tax preparation app by H&R Block, running on Capacitor.
+- [Picproved](https://forum.ionicframework.com/t/picproved-a-passport-photo-app-with-on-device-mediapipe-wrapped-with-capacitor/252289) - Passport and visa photo app that checks photos on the device with MediaPipe, with a write-up of how it is wrapped with Capacitor.
 - [snapAddy](https://capawesome.io/blog/case-study-snapaddy-live-updates/) - B2B contact data capture app with more than 200,000 monthly active users.
 - [Spreekuur.nl](https://ionic.io/resources/case-studies/topicus) - Dutch healthcare consultation app by Topicus, built with Ionic 7 and Capacitor 5.
 - [StoryHunt](https://capawesome.io/blog/case-study-storyhunt/) - Travel app with interactive maps and audio tours, built with Ionic, Angular, and Capacitor.
