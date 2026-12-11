@@ -511,6 +511,7 @@ Free and open source Capacitor starter apps.
 - [capacitor-privacy-screen-demo](https://github.com/capawesome-team/capacitor-privacy-screen-demo) - Simple demo app to demonstrate the use of the Capacitor Privacy Screen plugin.
 - [capacitor-live-update-demo](https://github.com/capawesome-team/capacitor-live-update-demo) - Simple Ionic app to demonstrate the use of the Capacitor Live Update plugin.
 - [capacitor-angular-starter-guide-demo](https://github.com/capawesome-team/capacitor-angular-starter-guide-demo) - Simple Ionic Angular app, built as part of the Capawesome starter guide.
+- [eikon-react](https://github.com/fmw666/eikon-react) - React starter CLI that can add a Capacitor shell for iOS and Android next to the same Vite and Tailwind CSS web app.
 
 ## Tools
 
